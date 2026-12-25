@@ -151,7 +151,7 @@ When the branch is taken during the execute stage, it needs to stall the instruc
 
 ## Supported Instruction Set Architecture
 
-<img src="https://github.com/ThangPhamEng/RISC-V-RV32I/blob/main/design%20docs/supported_instruction_set.jpg" alt="ISA" >
+<img src="https://github.com/ThangPhamEng/RISC-V-RV32I/blob/main/design/instruction_set.jpg" alt="ISA" >
 
 
 
