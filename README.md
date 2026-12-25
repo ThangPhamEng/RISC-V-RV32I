@@ -101,49 +101,49 @@ Install RV32I toolchains.
 
 ## Screnshots
 
-![alt text](https://github.com/adityatripathiiit/RISCV_Three_Stage/blob/master/screenshots/pipeline_overview.png)
-![alt text](https://github.com/adityatripathiiit/RISCV_Three_Stage/blob/master/screenshots/stages_function.png)
+![alt text](https://github.com/ThangPhamEng/RISC-V-RV32I/blob/main/screenshots/pipeline_overview.png)
+![alt text](https://github.com/ThangPhamEng/RISC-V-RV32I/blob/main/screenshots/stages_function.png)
 
 **Register Forwarding**
 
 When the data value of a register is calculated in a previous instruction and the updated value is used for the next instruction, the problem of data hazard occurs. To overcome this the updated register value is directly transfered from the writeback stage to execute stage.
 
-<img src="https://github.com/adityatripathiiit/RISCV_Three_Stage/blob/master/screenshots/data_forwarding.png" alt="Register Forwarding"> 
+<img src="https://github.com/ThangPhamEng/RISC-V-RV32I/blob/main/screenshots/data_forwarding.png" alt="Register Forwarding"> 
 
 
 **Branch Penalty**
 
 When the branch is taken during the execute stage, it needs to stall the instructions that have been fetched into the pipeline, which causes a delay/stall of two instructions, so the extra cost of the branch is two.
 
-<img src="https://github.com/adityatripathiiit/RISCV_Three_Stage/blob/master/screenshots/branch.png" alt="Branch Penalty">
+<img src="https://github.com/ThangPhamEng/RISC-V-RV32I/blob/main/screenshots/branch.png" alt="Branch Penalty">
 
 ## C codes used for testing the pipeline
 
 **Fibonacci Sequence**
 
-<img src="https://github.com/adityatripathiiit/RISCV_Three_Stage/blob/master/screenshots/fibonacci_test.png" alt="Fibonacci Sequence">
+<img src="https://github.com/ThangPhamEng/RISC-V-RV32I/blob/main/screenshots/fibonacci_test.png" alt="Fibonacci Sequence">
 
 **Sorting an array**
 
-<img src="https://github.com/adityatripathiiit/RISCV_Three_Stage/blob/master/screenshots/sorting_test.png" alt="Sorting" >
+<img src="https://github.com/ThangPhamEng/RISC-V-RV32I/blob/main/screenshots/sorting_test.png" alt="Sorting" >
 
 **Addition of two numbers**
 
-<img src="https://github.com/adityatripathiiit/RISCV_Three_Stage/blob/master/screenshots/addition_test.png" alt="Addition">
+<img src="https://github.com/ThangPhamEng/RISC-V-RV32I/blob/main/screenshots/addition_test.png" alt="Addition">
 
 
 **Shifting**
 
-<img src="https://github.com/adityatripathiiit/RISCV_Three_Stage/blob/master/screenshots/shifting_test.png" alt="Shifting">
+<img src="https://github.com/ThangPhamEng/RISC-V-RV32I/blob/main/screenshots/shifting_test.png" alt="Shifting">
 
 **Negative integers**
 
-<img src="https://github.com/adityatripathiiit/RISCV_Three_Stage/blob/master/screenshots/negative_test.png" alt="Shifting" >
+<img src="https://github.com/ThangPhamEng/RISC-V-RV32I/blob/main/screenshots/negative_test.png" alt="Shifting" >
 
 
 **Waveform for all the wires**
 
-<img src="https://github.com/adityatripathiiit/RISCV_Three_Stage/blob/master/screenshots/wave.png" alt="wave" >
+<img src="https://github.com/ThangPhamEng/RISC-V-RV32I/blob/main/screenshots/wave.png" alt="wave" >
 
 ## 
 
@@ -151,7 +151,7 @@ When the branch is taken during the execute stage, it needs to stall the instruc
 
 ## Supported Instruction Set Architecture
 
-<img src="https://github.com/adityatripathiiit/RISCV_Three_Stage/blob/master/design docs/supported_instruction_set.jpg" alt="ISA" >
+<img src="https://github.com/ThangPhamEng/RISC-V-RV32I/blob/main/design%20docs/supported_instruction_set.jpg" alt="ISA" >
 
 
 
