@@ -94,7 +94,7 @@ end
 ///////////////////////////////////////////////////////////
     memory # (
         .SIZE(DMEMSIZE),
-        .FILE("../mem_generator/imem_dmem/dmem.hex")
+        .FILE("../generator/imem_dmem/dmem.hex")
     ) dmem (
         .clk   (clk),
         .read_ready(pipe.dmem_read_ready),

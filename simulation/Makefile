@@ -43,15 +43,15 @@ shifting:
 	make clean
 
 negative: 
-	cd ../mem_generator && $(MAKE) clean
-	$(MAKE) negative -C ../mem_generator
+	cd ../generator && $(MAKE) clean
+	$(MAKE) negative -C ../generator
 	iverilog $(BFLAGS) -o riscv_output
 	vvp riscv_output
 	make clean
 
 xor: 
-	cd ../mem_generator && $(MAKE) clean
-	$(MAKE) xor -C ../mem_generator
+	cd ../generator && $(MAKE) clean
+	$(MAKE) xor -C ../generator
 	iverilog $(BFLAGS) -o riscv_output
 	vvp riscv_output
 	make clean

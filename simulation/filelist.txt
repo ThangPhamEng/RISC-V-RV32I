@@ -1,4 +1,4 @@
-+incdir+../modules
-../modules/pipeline.v
-../modules/tb_pipeline.v
-../modules/memory.v
++incdir+../modules_verilog
+../modules_verilog/pipeline.v
+../modules_verilog/tb_pipeline.v
+../modules_verilog/memory.v
